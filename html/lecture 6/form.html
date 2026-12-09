@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Forms</h1>
+    <div>
+        <form action="welcomePage.html" target="_blank">
+
+            <fieldset>
+<legend> Enter your basic information </legend>
+           
+            <input type="text" placeholder="enter your name">
+            <br><br>
+            <input type="email" placeholder="enter your email">
+            <br><br>
+            <input type="password" placeholder="enter your password">
+            <br><br>
+
+            <label for="fullname">Full name:</label>
+            <input type="text" id="fullname" placeholder="enter your name" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="enter your email" required>
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id=" password" placeholder="enter your password" required>
+
+            <br><br>
+            <label for="checkbox">Are you 18+ ?:</label>
+            <input type="checkbox" id=" checkbox" required>
+
+            <br><br>
+            <label for="phoneNumber">Enter your phone number:</label>
+            <input type="number" id=" phoneNumber"required  min="0">
+
+
+            <br><br>
+            <label for="Gender">Gender:</label>
+            <label for="Male">Male:</label>
+            <input type="radio" id=" Male" name="Gender" required>
+            <label for="Gender">Female:</label>
+            <input type="radio" id=" Gender" name="Gender" required>
+
+            <br><br>
+            <label for="date">Enter your DOB:</label>
+            <input type="date" id=" date" required>
+
+            <br><br>
+            <label for="file">upload your photo :</label>
+            <input type="file" id=" file" required>
+
+<br><br>
+ <label for="city">Select your city :</label>
+<select name="city" id="city">
+
+    <option value="delhi">delhi</option>
+    <option value="lucknow">lucknow</option>
+    <option value="mumbi">mumbi</option>
+    <option value="vanaras">vanaras</option>
+    <option value="kanpur">kanpur</option>
+    <option value="hardoi" selected>hardoi</option>
+    <option value="farrukhabad">farrukhabad</option>
+
+</select>
+
+<br><br>
+<button type="submit"> Submit form </button>
+
+ </fieldset>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
