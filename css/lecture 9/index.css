@@ -1,0 +1,73 @@
+span {
+    color: greenyellow;
+
+}
+
+h3 {
+    color: rgb(148, 239, 13);
+
+}
+
+a,
+li {
+    color: pink;
+}
+
+.hello {
+    color: rgb(225, 44, 44);
+}
+
+.hello2 {
+    background-color: blue;
+}
+
+#nihal {
+    color: chocolate;
+}
+
+.rakhi {
+
+    color: aquamarine;
+}
+
+div>p {
+    color: rgb(20, 244, 244);
+}
+
+a+p {
+    color: rgb(198, 13, 13);
+}
+
+a~p {
+    color: rgb(193, 172, 165);
+}
+
+#nihal:hover {
+    background-color: rgb(136, 241, 31);
+}
+
+li:last-child {
+    color: rgb(130, 255, 4);
+}
+
+li:nth-child(2n+2) {
+    color: rgb(207, 9, 9);
+
+}
+
+h1::after {
+    content: " ji";
+}
+
+h1::before {
+    content: " hii ";
+}
+
+h1::first-letter {
+    color: rgb(12, 7, 167);
+}
+
+h1::selection {
+    color: rgb(45, 23, 1);
+    background-color: rgb(239, 15, 15);
+}
