@@ -1,0 +1,66 @@
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#aditya {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#lakshya {
+    font-size: 100px;
+    text-indent: 100px;
+    text-shadow: -10px -10px 20px red;
+}
+
+p {
+    font-size: 100px;
+    font-weight: bolder;
+
+}
+
+#anu {
+    font-style: italic;
+    font-variant: small-caps;
+    line-height: 3;
+    letter-spacing: 3px;
+    word-spacing: 10px;
+}
+
+#vivek {
+    text-align: center;
+    border: 1px solid red;
+}
+
+#nilesh {
+    text-align: center;
+    border: 1px solid red;
+    display: block;
+    text-decoration: underline dashed;
+    text-decoration: line-through;
+    text-decoration: underline;
+    text-decoration: overline;
+    text-decoration: underline wavy;
+
+
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase;
+
+
+
+}
+
+em {
+    font-style: normal;
+}
+
+#color {
+    color: rgb(244, 17, 17);
+    color: #0000ff;
+    color: rgb(227, 0, 61);
+    color: rgb(67, 255, 4);
+    color: hsl(232, 99%, 54%);
+    color: hsla(360, 100%, 50%, 500%);
+    background-color: rgb(50, 20, 60);
+
+}
